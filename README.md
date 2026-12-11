@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<p align="center"><strong>A modding tool for GTA VI.</strong><br>
+<p align="center"><strong>The modding toolkit for GTA VI.</strong><br>
 Explore the whole game. See its world the way the game draws it. Export anything. Edit live.</p>
 
 <p align="center">
